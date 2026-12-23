@@ -12,7 +12,7 @@
 | 文件 | 说明 | 规则数 |
 | --- | --- | ---: |
 | `rules/webrtc.list` | WebRTC / STUN 常用端口（3478-3479、5349-5350、19302-19309） | 12 |
-| `rules/direct.list` | 局域网、私有网络、本地域名、国内常见服务与 CDN | 521 |
+| `rules/direct.list` | 局域网、私有网络、Tailscale 内网与进程、本地域名、国内常见服务与 CDN | 529 |
 | `rules/proxy.list` | 通用境外服务、支付/Web3、日台动漫、Telegram IP 段、开发者平台与 IP 检测站点 | 423 |
 | `rules/google.list` | Google 服务、Google AI（Gemini / AI Studio）及学术站点 | 166 |
 | `rules/openai.list` | OpenAI / ChatGPT / Sora | 10 |
